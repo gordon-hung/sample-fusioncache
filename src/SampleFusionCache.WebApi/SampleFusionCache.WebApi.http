@@ -1,0 +1,6 @@
+@SampleFusionCache.WebApi_HostAddress = http://localhost:5022
+
+GET {{SampleFusionCache.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

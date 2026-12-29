@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-fusioncache-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-fusioncache**.
 
 ## Read the README first
 
@@ -15,18 +15,18 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-fusioncache-sample`
-- Solution: `GHLearning.FusionCacheSample.sln`
+- GitHub: `gordon-hung/sample-fusioncache`
+- Solution: `SampleFusionCache.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleFusionCache.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.FusionCacheSample.Application/GHLearning.FusionCacheSample.Application.csproj` (library/app)
-  - `src/GHLearning.FusionCacheSample.Domain/GHLearning.FusionCacheSample.Domain.csproj` (library/app)
-  - `src/GHLearning.FusionCacheSample.Infrastructure/GHLearning.FusionCacheSample.Infrastructure.csproj` (library/app)
-  - `src/GHLearning.FusionCacheSample.SharedKernel/GHLearning.FusionCacheSample.SharedKernel.csproj` (library/app)
-  - `src/GHLearning.FusionCacheSample.WebApi/GHLearning.FusionCacheSample.WebApi.csproj` (web)
-  - `tests/GHLearning.FusionCacheSample.ApplicationTests/GHLearning.FusionCacheSample.ApplicationTests.csproj` (tests)
-  - `tests/GHLearning.FusionCacheSample.WebApiTests/GHLearning.FusionCacheSample.WebApiTests.csproj` (tests)
+  - `src/SampleFusionCache.Application/SampleFusionCache.Application.csproj` (library/app)
+  - `src/SampleFusionCache.Domain/SampleFusionCache.Domain.csproj` (library/app)
+  - `src/SampleFusionCache.Infrastructure/SampleFusionCache.Infrastructure.csproj` (library/app)
+  - `src/SampleFusionCache.SharedKernel/SampleFusionCache.SharedKernel.csproj` (library/app)
+  - `src/SampleFusionCache.WebApi/SampleFusionCache.WebApi.csproj` (web)
+  - `tests/SampleFusionCache.ApplicationTests/SampleFusionCache.ApplicationTests.csproj` (tests)
+  - `tests/SampleFusionCache.WebApiTests/SampleFusionCache.WebApiTests.csproj` (tests)
 
 ## Build and test
 
