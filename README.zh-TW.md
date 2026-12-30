@@ -1,6 +1,6 @@
 # sample-fusioncache
 
-[![.NET](https://github.com/gordon-hung/sample-fusioncache/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-fusioncache/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-fusioncache) [![codecov](https://codecov.io/github/gordon-hung/sample-fusioncache/graph/badge.svg?token=D12HRpI8Yu)](https://codecov.io/github/gordon-hung/sample-fusioncache)
+[![.NET](https://github.com/gordon-hung/sample-fusioncache/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-fusioncache/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-fusioncache) [![codecov](https://codecov.io/github/gordon-hung/sample-fusioncache/graph/badge.svg?token=D12HRpI8Yu)](https://codecov.io/github/gordon-hung/sample-fusioncache)
 
 [English](README.md) | **繁體中文**
 
